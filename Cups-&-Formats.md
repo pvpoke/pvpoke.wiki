@@ -38,6 +38,9 @@ Integer that defines the number of restricted Pokemon allowed on a team.
 ### restrictedPokemon (optional)
 Array of Pokemon ID's that define a cup's restricted Pokemon list. Shadow Pokemon don't need to be explicitly listed.
 
+### includeLowStatProduct (optional)
+When set to true, this parameter bypasses the global stat product filter which excludes Pokemon like Attack Deoxys, Pidgey, and Caterpie from cups.
+
 ### tierRules (optional)
 An object that defines points and eligibility in tier-based cups. This object has the following properties:
 
